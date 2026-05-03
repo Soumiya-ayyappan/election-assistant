@@ -1,0 +1,6 @@
+{
+  "name": "Election Assistant",
+  "description": "An interactive assistant explaining election timelines and key steps in an easy-to-follow manner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
